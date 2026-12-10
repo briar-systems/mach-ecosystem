@@ -166,6 +166,13 @@
       "category": "editors"
     },
     {
+      "id": "mach-vim",
+      "name": "mach.vim",
+      "url": "https://github.com/angluca/mach.vim",
+      "description": "Vim plugin for Mach language.",
+      "category": "editors"
+    },
+    {
       "id": "graft",
       "name": "graft",
       "url": "https://github.com/briar-systems/graft",
