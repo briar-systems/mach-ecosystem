@@ -16,6 +16,8 @@ Browse it with search, sorting, and project details at [machlang.org/ecosystem](
 - [Web](#web)
 - [Networking](#networking)
 - [Cryptography](#cryptography)
+- [Data and compression](#data-and-compression)
+- [General libraries](#general-libraries)
 - [Graphics](#graphics)
 - [Media and assets](#media-and-assets)
 - [GUI](#gui)
@@ -33,13 +35,15 @@ _The compiler, toolchain, and standard library._
 
 - [mach](https://github.com/briar-systems/mach) - The Mach compiler and toolchain: a systems programming language with no hidden behavior.
 - [mach-std](https://github.com/briar-systems/mach-std) - The Mach standard library.
+- [masc](https://github.com/briar-systems/masc) - Assembler and instruction set catalog for x86-64, AArch64, RISC-V, wasm, and SPIR-V.
+- [mink](https://github.com/briar-systems/mink) - Linker and target catalog for ELF, PE, Mach-O, wasm, and SPIR-V.
+- [mirl](https://github.com/briar-systems/mirl) - Intermediate representation, optimizer, and code generation behind the Mach compiler.
 
 ## Tooling
 
 _Language servers, grammars, templates, and benchmarks._
 
 - [mach-bench](https://github.com/briar-systems/mach-bench) - Paired Mach and C benchmarks with identical kernels and data, checksum-verified, used to measure Mach codegen.
-- [mach-lsp](https://github.com/briar-systems/mach-lsp) - Language server built on the Mach compiler's own frontend.
 - [mach-template](https://github.com/briar-systems/mach-template) - Starting point for Mach projects with library layout, tiered CI, tag-driven releases, and branch rules as data.
 - [mach-tree-sitter](https://github.com/briar-systems/mach-tree-sitter) - Tree-sitter grammar for Mach.
 
@@ -54,6 +58,7 @@ _Plugins and extensions for editors._
 
 _Servers and frameworks for building on the web._
 
+- [graft](https://github.com/briar-systems/graft) - Hosts laurel applications in-process in hedge.
 - [hedge](https://github.com/briar-systems/hedge) - Lightweight production web server written in Mach.
 - [laurel](https://github.com/briar-systems/laurel) - Lightweight production web application framework for Mach.
 
@@ -62,6 +67,7 @@ _Servers and frameworks for building on the web._
 _Protocols and transports._
 
 - [mach-acme](https://github.com/briar-systems/mach-acme) - Lightweight ACME client.
+- [mach-fetch](https://github.com/briar-systems/mach-fetch) - HTTP client over TCP and TLS.
 - [mach-http](https://github.com/briar-systems/mach-http) - Lightweight HTTP protocol engines.
 - [mach-quic](https://github.com/briar-systems/mach-quic) - Lightweight QUIC transport.
 - [mach-tls](https://github.com/briar-systems/mach-tls) - Lightweight TLS.
@@ -72,6 +78,25 @@ _Cryptographic primitives and protocols._
 
 - [mach-crypto](https://github.com/briar-systems/mach-crypto) - Lightweight cryptographic primitives.
 - [mach-pki](https://github.com/briar-systems/mach-pki) - X.509 certificates, CMS signed data, and PKI message formats.
+
+## Data and compression
+
+_Readers and writers for data formats, text encodings, and compression._
+
+- [mach-deflate](https://github.com/briar-systems/mach-deflate) - DEFLATE compression with zlib and gzip framing, and CRC-32.
+- [mach-encoding](https://github.com/briar-systems/mach-encoding) - Text encodings such as base64.
+- [mach-json](https://github.com/briar-systems/mach-json) - JSON reading and writing.
+- [mach-toml](https://github.com/briar-systems/mach-toml) - TOML reading.
+- [mach-yaml](https://github.com/briar-systems/mach-yaml) - YAML reading and writing.
+- [mach-zstd](https://github.com/briar-systems/mach-zstd) - Zstandard compression.
+
+## General libraries
+
+_Math, text processing, threading, and other building blocks._
+
+- [mach-math](https://github.com/briar-systems/mach-math) - Vector, matrix, and quaternion math.
+- [mach-posix-threads](https://github.com/briar-systems/mach-posix-threads) - Host thread backend for std, built on pthread_create.
+- [mach-regex](https://github.com/briar-systems/mach-regex) - Linear-time regular expressions in RE2 syntax.
 
 ## Graphics
 
@@ -97,6 +122,7 @@ _Images, fonts, documents, models, and audio._
 _User interface libraries._
 
 - [blit](https://github.com/briar-systems/blit) - Immediate-mode GUI library.
+- [loom](https://github.com/briar-systems/loom) - Immediate-mode terminal UI library.
 
 ## Game Dev
 
@@ -144,6 +170,7 @@ _Small projects that show how Mach is written._
 
 _Projects no longer maintained, kept for the record._
 
+- [mach-lsp](https://github.com/briar-systems/mach-lsp) - Language server, superseded by the compiler's own mach lsp from mach 7.10.
 - [mach-mdns](https://github.com/briar-systems/mach-mdns) - mDNS and DNS-SD (RFC 6762 and 6763) library.
 - [mach-mqtt](https://github.com/briar-systems/mach-mqtt) - MQTT 3.1.1 protocol library and broker.
 

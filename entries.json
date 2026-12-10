@@ -31,6 +31,16 @@
       "description": "Cryptographic primitives and protocols."
     },
     {
+      "id": "formats",
+      "title": "Data and compression",
+      "description": "Readers and writers for data formats, text encodings, and compression."
+    },
+    {
+      "id": "libraries",
+      "title": "General libraries",
+      "description": "Math, text processing, threading, and other building blocks."
+    },
+    {
       "id": "graphics",
       "title": "Graphics",
       "description": "GPU APIs, windowing, and shaders."
@@ -92,6 +102,27 @@
       "category": "core"
     },
     {
+      "id": "masc",
+      "name": "masc",
+      "url": "https://github.com/briar-systems/masc",
+      "description": "Assembler and instruction set catalog for x86-64, AArch64, RISC-V, wasm, and SPIR-V.",
+      "category": "core"
+    },
+    {
+      "id": "mink",
+      "name": "mink",
+      "url": "https://github.com/briar-systems/mink",
+      "description": "Linker and target catalog for ELF, PE, Mach-O, wasm, and SPIR-V.",
+      "category": "core"
+    },
+    {
+      "id": "mirl",
+      "name": "mirl",
+      "url": "https://github.com/briar-systems/mirl",
+      "description": "Intermediate representation, optimizer, and code generation behind the Mach compiler.",
+      "category": "core"
+    },
+    {
       "id": "mach-bench",
       "name": "mach-bench",
       "url": "https://github.com/briar-systems/mach-bench",
@@ -102,8 +133,9 @@
       "id": "mach-lsp",
       "name": "mach-lsp",
       "url": "https://github.com/briar-systems/mach-lsp",
-      "description": "Language server built on the Mach compiler's own frontend.",
-      "category": "tooling"
+      "description": "Language server, superseded by the compiler's own mach lsp from mach 7.10.",
+      "category": "tooling",
+      "archived": true
     },
     {
       "id": "mach-template",
@@ -134,6 +166,13 @@
       "category": "editors"
     },
     {
+      "id": "graft",
+      "name": "graft",
+      "url": "https://github.com/briar-systems/graft",
+      "description": "Hosts laurel applications in-process in hedge.",
+      "category": "web"
+    },
+    {
       "id": "hedge",
       "name": "hedge",
       "url": "https://github.com/briar-systems/hedge",
@@ -152,6 +191,13 @@
       "name": "mach-acme",
       "url": "https://github.com/briar-systems/mach-acme",
       "description": "Lightweight ACME client.",
+      "category": "networking"
+    },
+    {
+      "id": "mach-fetch",
+      "name": "mach-fetch",
+      "url": "https://github.com/briar-systems/mach-fetch",
+      "description": "HTTP client over TCP and TLS.",
       "category": "networking"
     },
     {
@@ -204,6 +250,69 @@
       "url": "https://github.com/briar-systems/mach-pki",
       "description": "X.509 certificates, CMS signed data, and PKI message formats.",
       "category": "crypto"
+    },
+    {
+      "id": "mach-deflate",
+      "name": "mach-deflate",
+      "url": "https://github.com/briar-systems/mach-deflate",
+      "description": "DEFLATE compression with zlib and gzip framing, and CRC-32.",
+      "category": "formats"
+    },
+    {
+      "id": "mach-encoding",
+      "name": "mach-encoding",
+      "url": "https://github.com/briar-systems/mach-encoding",
+      "description": "Text encodings such as base64.",
+      "category": "formats"
+    },
+    {
+      "id": "mach-json",
+      "name": "mach-json",
+      "url": "https://github.com/briar-systems/mach-json",
+      "description": "JSON reading and writing.",
+      "category": "formats"
+    },
+    {
+      "id": "mach-toml",
+      "name": "mach-toml",
+      "url": "https://github.com/briar-systems/mach-toml",
+      "description": "TOML reading.",
+      "category": "formats"
+    },
+    {
+      "id": "mach-yaml",
+      "name": "mach-yaml",
+      "url": "https://github.com/briar-systems/mach-yaml",
+      "description": "YAML reading and writing.",
+      "category": "formats"
+    },
+    {
+      "id": "mach-zstd",
+      "name": "mach-zstd",
+      "url": "https://github.com/briar-systems/mach-zstd",
+      "description": "Zstandard compression.",
+      "category": "formats"
+    },
+    {
+      "id": "mach-math",
+      "name": "mach-math",
+      "url": "https://github.com/briar-systems/mach-math",
+      "description": "Vector, matrix, and quaternion math.",
+      "category": "libraries"
+    },
+    {
+      "id": "mach-posix-threads",
+      "name": "mach-posix-threads",
+      "url": "https://github.com/briar-systems/mach-posix-threads",
+      "description": "Host thread backend for std, built on pthread_create.",
+      "category": "libraries"
+    },
+    {
+      "id": "mach-regex",
+      "name": "mach-regex",
+      "url": "https://github.com/briar-systems/mach-regex",
+      "description": "Linear-time regular expressions in RE2 syntax.",
+      "category": "libraries"
     },
     {
       "id": "mach-gl",
@@ -273,6 +382,13 @@
       "name": "blit",
       "url": "https://github.com/briar-systems/blit",
       "description": "Immediate-mode GUI library.",
+      "category": "gui"
+    },
+    {
+      "id": "loom",
+      "name": "loom",
+      "url": "https://github.com/briar-systems/loom",
+      "description": "Immediate-mode terminal UI library.",
       "category": "gui"
     },
     {
