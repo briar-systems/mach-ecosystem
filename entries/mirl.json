@@ -1,0 +1,6 @@
+{
+  "name": "mirl",
+  "url": "https://github.com/briar-systems/mirl",
+  "description": "Intermediate representation, optimizer, and code generation behind the Mach compiler.",
+  "category": "core"
+}

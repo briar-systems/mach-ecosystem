@@ -1,0 +1,6 @@
+{
+  "name": "mach-fetch",
+  "url": "https://github.com/briar-systems/mach-fetch",
+  "description": "HTTP client over TCP and TLS.",
+  "category": "networking"
+}

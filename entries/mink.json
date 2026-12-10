@@ -1,0 +1,6 @@
+{
+  "name": "mink",
+  "url": "https://github.com/briar-systems/mink",
+  "description": "Linker and target catalog for ELF, PE, Mach-O, wasm, and SPIR-V.",
+  "category": "core"
+}

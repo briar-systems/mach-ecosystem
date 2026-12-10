@@ -1,0 +1,6 @@
+{
+  "name": "mach-deflate",
+  "url": "https://github.com/briar-systems/mach-deflate",
+  "description": "DEFLATE compression with zlib and gzip framing, and CRC-32.",
+  "category": "formats"
+}

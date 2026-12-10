@@ -1,0 +1,6 @@
+{
+  "name": "mach-yaml",
+  "url": "https://github.com/briar-systems/mach-yaml",
+  "description": "YAML reading and writing.",
+  "category": "formats"
+}

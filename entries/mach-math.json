@@ -1,0 +1,6 @@
+{
+  "name": "mach-math",
+  "url": "https://github.com/briar-systems/mach-math",
+  "description": "Vector, matrix, and quaternion math.",
+  "category": "libraries"
+}

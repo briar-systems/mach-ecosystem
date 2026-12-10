@@ -1,6 +1,7 @@
 {
   "name": "mach-lsp",
   "url": "https://github.com/briar-systems/mach-lsp",
-  "description": "Language server built on the Mach compiler's own frontend.",
-  "category": "tooling"
+  "description": "Language server, superseded by the compiler's own mach lsp from mach 7.10.",
+  "category": "tooling",
+  "archived": true
 }

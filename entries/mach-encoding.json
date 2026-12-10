@@ -1,0 +1,6 @@
+{
+  "name": "mach-encoding",
+  "url": "https://github.com/briar-systems/mach-encoding",
+  "description": "Text encodings such as base64.",
+  "category": "formats"
+}

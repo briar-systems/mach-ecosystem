@@ -1,0 +1,6 @@
+{
+  "name": "mach-json",
+  "url": "https://github.com/briar-systems/mach-json",
+  "description": "JSON reading and writing.",
+  "category": "formats"
+}
