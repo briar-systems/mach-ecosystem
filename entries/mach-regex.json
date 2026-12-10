@@ -1,0 +1,6 @@
+{
+  "name": "mach-regex",
+  "url": "https://github.com/briar-systems/mach-regex",
+  "description": "Linear-time regular expressions in RE2 syntax.",
+  "category": "libraries"
+}
