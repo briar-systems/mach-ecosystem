@@ -1,0 +1,6 @@
+{
+  "name": "mach-zstd",
+  "url": "https://github.com/briar-systems/mach-zstd",
+  "description": "Zstandard compression.",
+  "category": "formats"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "graft",
+  "url": "https://github.com/briar-systems/graft",
+  "description": "Hosts laurel applications in-process in hedge.",
+  "category": "web"
+}

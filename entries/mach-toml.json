@@ -1,0 +1,6 @@
+{
+  "name": "mach-toml",
+  "url": "https://github.com/briar-systems/mach-toml",
+  "description": "TOML reading.",
+  "category": "formats"
+}

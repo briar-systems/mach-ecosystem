@@ -31,6 +31,16 @@
       "description": "Cryptographic primitives and protocols."
     },
     {
+      "id": "formats",
+      "title": "Data and compression",
+      "description": "Readers and writers for data formats, text encodings, and compression."
+    },
+    {
+      "id": "libraries",
+      "title": "General libraries",
+      "description": "Math, text processing, threading, and other building blocks."
+    },
+    {
       "id": "graphics",
       "title": "Graphics",
       "description": "GPU APIs, windowing, and shaders."
@@ -49,6 +59,11 @@
       "id": "games",
       "title": "Game Dev",
       "description": "Engines, frameworks, and game tooling."
+    },
+    {
+      "id": "emulation",
+      "title": "Emulation",
+      "description": "Emulators, emulation APIs, and related tooling."
     },
     {
       "id": "simulation",

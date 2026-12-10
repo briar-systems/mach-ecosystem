@@ -1,0 +1,6 @@
+{
+  "name": "mach-posix-threads",
+  "url": "https://github.com/briar-systems/mach-posix-threads",
+  "description": "Host thread backend for std, built on pthread_create.",
+  "category": "libraries"
+}

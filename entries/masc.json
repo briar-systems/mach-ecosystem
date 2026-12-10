@@ -1,0 +1,6 @@
+{
+  "name": "masc",
+  "url": "https://github.com/briar-systems/masc",
+  "description": "Assembler and instruction set catalog for x86-64, AArch64, RISC-V, wasm, and SPIR-V.",
+  "category": "core"
+}

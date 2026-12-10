@@ -1,0 +1,6 @@
+{
+  "name": "loom",
+  "url": "https://github.com/briar-systems/loom",
+  "description": "Immediate-mode terminal UI library.",
+  "category": "gui"
+}
